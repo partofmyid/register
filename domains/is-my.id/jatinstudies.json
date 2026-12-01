@@ -1,0 +1,13 @@
+{
+  "description": "Study Platform distributes lectures",
+  "domain": "is-my.id",
+  "subdomain": "jatinstudies",
+  "owner": {
+    "repo": "https://github.com/infobalaji00/jatinstudies",
+    "email": "infobalaji00@Gmail.com"
+  },
+  "record": {
+    "CNAME": "infobalaji00.github.io"
+  },
+  "proxied": false
+}
