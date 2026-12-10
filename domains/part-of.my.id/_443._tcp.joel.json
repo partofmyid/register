@@ -1,0 +1,16 @@
+{
+  "owner": {
+    "username": "joestr",
+    "email": "strasser999@gmail.com"
+  },
+  "records": {
+    "TLSA": [
+      {
+        "usage": 3,
+        "selector": 1,
+        "matching_type": 2,
+        "certificate": "c1f16e419e0233a1b8fcfad65e465aec1621fbe9179abe51e7ee84774dcdf81559750ae785a955779cc6d65fd6b648c36c183dd497f17be1a8b4d4011183e9c2"
+      }
+    ]
+  }
+}
