@@ -4,7 +4,7 @@
     "email": "max928797@gmail.com"
   },
   "records": {
-    "CNAME": "yoio-2tq.pages.dev"
+    "REDIRECT": "https://yoio.is-a.bot"
   },
-  "proxied": false
+  "proxied": true
 }
