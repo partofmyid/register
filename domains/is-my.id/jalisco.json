@@ -1,0 +1,9 @@
+{
+  "description": "Personal temporary email inbox (receive-only) via Catchmail MX. Not a website.",
+  "owner": {
+    "username": "IK127-Maker"
+  },
+  "records": {
+    "MX": ["smtp.catchmail.io"]
+  }
+}
