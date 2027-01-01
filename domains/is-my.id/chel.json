@@ -3,9 +3,7 @@
     "username": "TheVictimZ"
   },
   "records": {
-    "A": [
-      "173.212.202.60"
-    ]
+    "A": ["173.212.202.60"]
   },
   "proxied": false,
   "description": "Portfolio website"
